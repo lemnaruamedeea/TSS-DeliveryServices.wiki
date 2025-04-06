@@ -6,7 +6,7 @@ Acest wiki conține analiza detaliată a temei alese, inclusiv articole științ
 - [Analiza articolelor științifice](pagina-articole.md)
 - [Pagini web relevante](pagina-pagini-web.md)
 - [Definiții esențiale](pagina-definitii.md)
-- [Analiza aplicațiilor existente](pagina-aplicatii.md)
+- [Analiza aplicațiilor existente](Aplicații-de-livrare.md)
 - [Identificarea serviciilor și resurselor disponibile](pagina-servicii.md)
 - [Setup și Configurare](pagina-setup.md)
 
