@@ -2,7 +2,7 @@
 
 Acest wiki conține analiza detaliată a temei alese, inclusiv articole științifice, resurse web, definiții esențiale și analiza aplicațiilor existente. Fiecare capitol este detaliat într-o pagină separată.
 
-## Capitole:
+## Capitole
 - [Analiza articolelor științifice](pagina-articole.md)
 - [Pagini web relevante](pagina-pagini-web.md)
 - [Definiții esențiale](pagina-definitii.md)
