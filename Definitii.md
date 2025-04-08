@@ -48,7 +48,6 @@
 </li>
 </ul>
 <hr data-start="1379" data-end="1382" class="">
-<h2 data-start="1384" data-end="1407" class="">Tipuri de Testare</h2>
 <div class="overflow-x-auto bg-no-repeat contain-inline-size" bis_skin_checked="1">
 
 # Testare în dezvoltare software
