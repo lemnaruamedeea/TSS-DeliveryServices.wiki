@@ -1,12 +1,11 @@
 # 📊 Analiză Comparativă: Framework-uri și Tool-uri de Testare în Java
 
-Această analiză evaluează un set de framework-uri și librării de testare, pe baza următorilor factori critici:
+Această analiză evaluează un set de framework-uri și librării de testare, pe baza următorilor factori:
 
 - ⚙️ Funcționalitate oferită
 - 🧪 Tipul testelor suportate (unitar, integrare, UI, mutation)
 - 📈 Metrici & rapoarte generate
 - 🔧 Ușurință în integrare
-- 📚 Comunitate & documentație
 - 📌 Relevanță pentru aplicația de livrări
 
 ---
@@ -20,7 +19,14 @@ Această analiză evaluează un set de framework-uri și librării de testare, p
 | **Mockito** | Mocking & testare izolată | ✅ Unit testing cu dependențe | - Ușor de folosit<br>- Stabilește comportamentul dependențelor externe | - Poate ascunde lipsuri logice<br>- Necesită design clar pentru a fi eficient | ⚠️ Util dacă vom introduce clase dependente (ex: `NotificatorLivrare`) |
 | **Selenium** | Testare UI (automatizare) | ❌ Nu pentru teste unitare<br>✅ Teste E2E | - Testează flow real în browser<br>- Suportă multiple platforme | - Nu e relevant pentru testare logică<br>- Fragilitate mare la schimbări UI | ❌ Nu. Aplicația este back-end logic |
 | **AssertJ** | Asserții fluente | ✅ Unit testing | - Cod mai expresiv<br>- Ușor de citit pentru testare comportamentală | - Doar assertions, fără execuție sau mocking | ✅ Da. Crește claritatea în testele JUnit |
-| **Spock** (Groovy) | BDD + testare data-driven | ✅ Specificații<br>✅ Teste unitare/integration | - Sintaxă BDD<br>- Teste cu tabele de date<br>- Puternic pentru cazuri complexe | - Necesită Groovy<br>- Integrare Java parțială | ⚠️ Doar dacă echipa are experiență cu Groovy |
+
+## 📚 Resurse
+
+- 🔗 [JUnit 5 Docs](https://junit.org/junit5/docs/current/user-guide/)
+- 🔗 [JaCoCo & Maven](https://www.baeldung.com/jacoco)
+- 🔗 [PIT Mutation Testing](https://pitest.org/)
+- 🔗 [Mockito Tutorial](https://www.baeldung.com/mockito-series)
+- 🔗 [AssertJ Assertions](https://assertj.github.io/doc/)
 
 ## Concluzie
 
