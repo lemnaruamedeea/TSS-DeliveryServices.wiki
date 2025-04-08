@@ -82,7 +82,7 @@ Un **operator de mutație** este o regulă aplicată unui program pentru a crea 
 
 Mutanții astfel creați trebuie să fie validați din punct de vedere sintactic, pentru a asigura că programul modificat poate fi compilat și executat corect.
 
-## Operatorii de Mutație în Java (MuJava // Deprecated)
+## Operatorii de Mutație în Java
 
 În Java, există mai multe tipuri de operatori de mutație, care sunt clasificați în funcție de nivelul lor de aplicare și paradigma de programare utilizată:
 
