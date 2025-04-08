@@ -51,12 +51,29 @@
 <h2 data-start="1384" data-end="1407" class="">Tipuri de Testare</h2>
 <div class="overflow-x-auto bg-no-repeat contain-inline-size" bis_skin_checked="1">
 
+# Testare în dezvoltare software
 
-Testare unitară = Testarea individuală a unei metode sau clase pentru a verifica funcționalitatea în izolare.
-Testare de integrare = Verificarea modului în care mai multe componente ale aplicației funcționează împreună.
-Testare funcțională = Asigură că aplicația respectă cerințele funcționale specificate.
-Testare regresivă = Verifică dacă modificările de cod nu afectează funcționalitățile existente.
-Testare automatizată = Teste scrise în cod care se pot rula automat, fără intervenție umană.
+Acest document descrie diferitele tipuri de testare utilizate în dezvoltarea software pentru a asigura calitatea și funcționarea corectă a aplicațiilor.
+
+## Tipuri de Testare
+
+### 1. **Testare unitară**
+Testarea unitară presupune testarea individuală a unei metode sau clase pentru a verifica funcționalitatea acestora în izolare. Scopul principal este de a asigura că fiecare componentă funcționează corect pe cont propriu.
+
+### 2. **Testare de integrare**
+Testarea de integrare verifică modul în care mai multe componente ale aplicației funcționează împreună. Acest tip de testare este important pentru a depista erorile care pot apărea atunci când diferite module sunt combinate.
+
+### 3. **Testare funcțională**
+Testarea funcțională se concentrează pe verificarea faptului că aplicația respectă cerințele funcționale specificate. Scopul este de a verifica dacă aplicația îndeplinește sarcinile pentru care a fost proiectată.
+
+### 4. **Testare regresivă**
+Testarea regresivă este folosită pentru a verifica dacă modificările de cod nu afectează funcționalitățile existente. Aceasta asigură că noile schimbări nu introduc erori în părțile deja funcționale ale aplicației.
+
+### 5. **Testare automatizată**
+Testarea automatizată implică scrierea de teste în cod care pot fi rulate automat, fără intervenție umană. Aceasta permite testarea rapidă și frecventă a aplicației, asigurându-se că modificările nu cauzează regresii.
+
+Aceste tehnici sunt esențiale pentru a construi aplicații fiabile și scalabile, care îndeplinesc așteptările utilizatorilor și cerințele de performanță.
+
 
 </div>
 <hr data-start="2039" data-end="2042" class="">
