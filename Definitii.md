@@ -55,7 +55,6 @@
 
 Acest document descrie diferitele tipuri de testare utilizate în dezvoltarea software pentru a asigura calitatea și funcționarea corectă a aplicațiilor.
 
-## Tipuri de Testare
 
 ### 1. **Testare unitară**
 Testarea unitară presupune testarea individuală a unei metode sau clase pentru a verifica funcționalitatea acestora în izolare. Scopul principal este de a asigura că fiecare componentă funcționează corect pe cont propriu.
