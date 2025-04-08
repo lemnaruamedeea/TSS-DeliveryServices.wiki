@@ -4,7 +4,7 @@ Acest wiki conține analiza detaliată a temei alese, inclusiv articole științ
 
 ## Capitole
 - [Analiza articolelor științifice și pagini web relevante](Analiza-articolelor-științifice-și-pagini-web-relevante.md)
-- [Analiza aplicațiilor existente](Aplicații-de-livrare-similare.md)
+- [Analiza aplicațiilor existente](Aplicații-de-livrare-similare)
 - [Setup și Configurare](Setup.md)
 
 
