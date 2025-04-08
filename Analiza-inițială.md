@@ -7,7 +7,6 @@ Acest wiki conține analiza detaliată a temei alese, inclusiv articole științ
 - [Pagini web relevante](Pagini-web-relevante.md)
 - [Definiții esențiale](Definiții-esențiale.md)
 - [Analiza aplicațiilor existente](Aplicații-de-livrare-similare.md)
-- [Identificarea serviciilor și resurselor disponibile](Servicii-și-resurse.md)
 - [Setup și Configurare](Setup.md)
 
 
