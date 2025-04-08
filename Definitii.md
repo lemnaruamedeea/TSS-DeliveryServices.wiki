@@ -19,7 +19,7 @@
 </li>
 </ul>
 <hr data-start="767" data-end="770" class="">
-<h2 data-start="772" data-end="813" class="">⚙️ Principii-cheie în Testarea Unitară</h2>
+<h2 data-start="772" data-end="813" class="">Principii-cheie în Testarea Unitară</h2>
 <ul data-start="815" data-end="1048">
 <li data-start="815" data-end="884" class="">
 <p data-start="817" data-end="884" class=""><strong data-start="817" data-end="828">Izolare</strong> – Codul testat trebuie separat de dependențe externe.</p>
@@ -48,7 +48,7 @@
 </li>
 </ul>
 <hr data-start="1379" data-end="1382" class="">
-<h2 data-start="1384" data-end="1407" class="">🧠 Tipuri de Testare</h2>
+<h2 data-start="1384" data-end="1407" class="">Tipuri de Testare</h2>
 <div class="overflow-x-auto bg-no-repeat contain-inline-size" bis_skin_checked="1">
 Tip | Descriere
 -- | --
