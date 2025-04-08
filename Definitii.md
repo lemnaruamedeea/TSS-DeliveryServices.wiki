@@ -50,7 +50,8 @@
 <hr data-start="1379" data-end="1382" class="">
 <div class="overflow-x-auto bg-no-repeat contain-inline-size" bis_skin_checked="1">
 
-#Tipuri de testare
+
+# Tipuri de testare
 
 Mai jos sunt tipuri de testare utilizate în dezvoltarea software pentru a asigura calitatea și funcționarea corectă a aplicațiilor:
 
