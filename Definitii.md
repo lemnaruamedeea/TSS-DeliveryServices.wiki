@@ -65,13 +65,49 @@ Testarea de integrare verifică modul în care mai multe componente ale aplicaț
 ### 3. **Testare funcțională**
 Testarea funcțională se concentrează pe verificarea faptului că aplicația respectă cerințele funcționale specificate. Scopul este de a verifica dacă aplicația îndeplinește sarcinile pentru care a fost proiectată.
 
-### 4. **Testare regresivă**
-Testarea regresivă este folosită pentru a verifica dacă modificările de cod nu afectează funcționalitățile existente. Aceasta asigură că noile schimbări nu introduc erori în părțile deja funcționale ale aplicației.
 
-### 5. **Testare automatizată**
+### 4. **Testare automatizată**
 Testarea automatizată implică scrierea de teste în cod care pot fi rulate automat, fără intervenție umană. Aceasta permite testarea rapidă și frecventă a aplicației, asigurându-se că modificările nu cauzează regresii.
 
 Aceste tehnici sunt esențiale pentru a construi aplicații fiabile și scalabile, care îndeplinesc așteptările utilizatorilor și cerințele de performanță.
+
+
+
+# Operator de Mutatie
+
+Un **operator de mutație** este o regulă aplicată unui program pentru a crea mutanți. Aceste mutații sunt modificări minore ale programului original, care pot include, printre altele:
+
+- Înlocuirea, adăugarea sau ștergerea unor operanzi
+- Ștergerea unor instrucțiuni
+
+Mutanții astfel creați trebuie să fie validați din punct de vedere sintactic, pentru a asigura că programul modificat poate fi compilat și executat corect.
+
+## Operatorii de Mutație în Java (MuJava // Deprecated)
+
+În Java, există mai multe tipuri de operatori de mutație, care sunt clasificați în funcție de nivelul lor de aplicare și paradigma de programare utilizată:
+
+### 1. **Traditional Mutation Operators (Operatori tradiționali de mutație la nivel de metodă)**
+
+Acești operatori sunt aplicabili oricărui limbaj de programare procedural. Ei vizează modificarea unor aspecte ale codului la nivelul metodelor, cum ar fi:
+
+- Modificarea argumentelor unei funcții
+- Schimbarea valorii de returnare a unei funcții
+- Modificarea fluxului de control
+
+### **Class Mutation Operator (Operatori de mutație pentru clase)**
+
+Acești operatori sunt specifici limbajului Java. Ei se concentrează pe aspecte precum:
+
+- **Încapsularea**: Modificarea accesibilității variabilelor și metodelor.
+- **Moștenirea**: Modificarea ierarhiei de moștenire, adăugând, schimbând sau eliminând clasele părinte.
+- **Polimorfism și dynamic binding**: Schimbarea comportamentului metodelor în funcție de instanțele obiectelor.
+- **Suprascrierea metodelor**: Modificarea comportamentului metodelor suprascrise pentru a testa diferite comportamente ale programului.
+
+### **Java Specific Mutation Operators**
+
+Anumite mutații sunt specifice sintaxei. Aceste mutații sunt utilizate pentru a testa robustețea aplicațiilor Java în fața modificărilor subtile ale comportamentului codului.
+
+
 
 
 </div>
