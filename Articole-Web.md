@@ -58,7 +58,7 @@ Un ghid detaliat care acoperă cele mai importante funcționalități ale JUnit 
 - Integrarea cu sistemele de build (ex: Maven, Gradle).
 > Link: https://www.baeldung.com/junit-5
 
-#### PIT Mutation Testing – pitest.org (Ghid oficial)
+### PIT Mutation Testing – pitest.org (Ghid oficial)
 
 Site-ul oficial al instrumentului PIT pentru testare mutațională în Java este o resursă esențială pentru înțelegerea principiilor acestei metode și integrarea în dezvoltarea software.
 
@@ -77,3 +77,23 @@ Articolul amplu explică fundamentele testării mutaționale punând accent pe a
 - Rolul testării mutaționale în acoperirea logicii decizionale.
 - Ghid de bune practici pentru testare riguroasă.
 > Link: https://bell-sw.com/blog/a-comprehensive-guide-to-mutation-testing-in-java/
+
+### JaCoCo - Introducere în JaCoCo
+
+JaCoCo (Java Code Coverage) este un instrument open-source utilizat pentru a măsura gradul de acoperire al codului sursă în timpul testării. Acest articol oferă un ghid detaliat despre integrarea JaCoCo în proiectele Java folosind Maven. Sunt explicate tipurile de acoperire disponibile (instrucțiuni, ramuri, metode), generarea de rapoarte și interpretarea acestora.
+
+  Idei principale:
+- JaCoCo se integrează ușor în tool-uri CI/CD.
+- Rapoartele HTML facilitează vizualizarea zonelor netestate.
+- Este un prim pas esențial pentru optimizarea testelor.
+> Link: https://www.eclemma.org/jacoco/
+
+### Code Coverage vs. Testarea Mutațională
+
+Acest articol compară două metode diferite de măsurare a eficienței testelor: code coverage clasic și testarea mutațională. Autorii evidențiază că acoperirea completă nu înseamnă automat că testele sunt mai eficiente.
+
+  Idei principale:
+- Acoperirea codului poate fi înșelătoare (ex. cod executat dar netestat logic).
+- Testarea mutațională verifică dacă testele detectează modificări reale (bug-uri simulate).
+- Se recomandă utilizarea testării mutaționale împreună cu code coverage pentru o imagine completă.
+> Link: https://journal.optivem.com/p/code-coverage-vs-mutation-testing
