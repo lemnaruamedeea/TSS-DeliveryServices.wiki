@@ -38,16 +38,6 @@ Ghidul oficial al framework-ului JUnit 5 utilizat pentru testare unitară în Ja
 - Suport avansat pentru testare modulară și parametrizată.
 > Link: https://junit.org/junit5/docs/current/user-guide/
 
-### Mutation Testing with PIT – Baeldung
-
-Articolul introductiv despre testarea mutațională folosind biblioteca PIT prezintă conceptele teoretice de bază și pașii de integrare într-un proiect Java utilizând Maven.
-
-  Idei principale:
-- Generarea automată de mutanți prin modificări minore în cod.
-- Evaluarea eficienței testelor existente.
-- Analiza rapoartelor de testare mutaționale.
-> Link: https://www.baeldung.com/java-mutation-testing-with-pitest
-
 ### A Guide to JUnit 5 – Baeldung
 
 Un ghid detaliat care acoperă cele mai importante funcționalități ale JUnit 5: de la scrierea testelor unitare până la utilizarea extensiilor și a testelor parametrizate. Totodată, oferă numeroase exemple de cod și bune practici pentru scrierea testelor clare.
@@ -58,7 +48,7 @@ Un ghid detaliat care acoperă cele mai importante funcționalități ale JUnit 
 - Integrarea cu sistemele de build (ex: Maven, Gradle).
 > Link: https://www.baeldung.com/junit-5
 
-### PIT Mutation Testing – pitest.org (Ghid oficial)
+### PIT Mutation Testing(Ghid oficial)
 
 Site-ul oficial al instrumentului PIT pentru testare mutațională în Java este o resursă esențială pentru înțelegerea principiilor acestei metode și integrarea în dezvoltarea software.
 
@@ -67,6 +57,27 @@ Site-ul oficial al instrumentului PIT pentru testare mutațională în Java este
 - Suport pentru integrare CI/CD și analiza calității testelor.
 - Testare orientată pe acoperire reală, nu doar cantitativă.
 > Link: https://pitest.org/
+
+### Mutational Testing with PIT in Java
+
+Acest articol oferă un ghid practic pentru implementarea testării mutaționale în Java folosind **PIT (PITEST)**, un framework popular.
+
+  Idei principale:
+- Mutanții sunt variante modificate ale codului (ex: `+` devine `-`).
+- PIT generează automat mutanți și raportează care sunt „omorâți” de teste.
+- Testele eficiente sunt cele care detectează majoritatea mutațiilor.
+- Verifică dacă testele validează logică, nu doar execută cod.
+> Link: https://www.baeldung.com/java-mutation-testing-with-pitest
+
+### Mutation Testing with PIT – Baeldung
+
+Articolul introductiv despre testarea mutațională folosind biblioteca PIT prezintă conceptele teoretice de bază și pașii de integrare într-un proiect Java utilizând Maven.
+
+  Idei principale:
+- Generarea automată de mutanți prin modificări minore în cod.
+- Evaluarea eficienței testelor existente.
+- Analiza rapoartelor de testare mutaționale.
+> Link: https://www.baeldung.com/java-mutation-testing-with-pitest
 
 ### Java Mutation Testing Explained – BellSoft Blog
 
@@ -78,7 +89,7 @@ Articolul amplu explică fundamentele testării mutaționale punând accent pe a
 - Ghid de bune practici pentru testare riguroasă.
 > Link: https://bell-sw.com/blog/a-comprehensive-guide-to-mutation-testing-in-java/
 
-### JaCoCo - Introducere în JaCoCo
+### JaCoCo - Introduction to JaCoCo
 
 JaCoCo (Java Code Coverage) este un instrument open-source utilizat pentru a măsura gradul de acoperire al codului sursă în timpul testării. Acest articol oferă un ghid detaliat despre integrarea JaCoCo în proiectele Java folosind Maven. Sunt explicate tipurile de acoperire disponibile (instrucțiuni, ramuri, metode), generarea de rapoarte și interpretarea acestora.
 
@@ -88,7 +99,21 @@ JaCoCo (Java Code Coverage) este un instrument open-source utilizat pentru a mă
 - Este un prim pas esențial pentru optimizarea testelor.
 > Link: https://www.baeldung.com/jacoco
 
-### Code Coverage vs. Testarea Mutațională
+### Types of Coverage Counters in JaCoCo
+
+Documentația oficială explică în detaliu cum funcționează fiecare tip de contor de acoperire în JaCoCo.
+
+  Idei principale:
+- Tipuri de contori explicate:
+  - **INSTRUCTION**: acoperirea instrucțiunilor efective (bytecode).
+  - **LINE**: acoperirea liniilor de cod.
+  - **BRANCH**: acoperirea ramurilor `if`, `switch`, etc.
+  - **COMPLEXITY**: măsoară complexitatea ciclomatică (număr de căi independente).
+  - **METHOD** și **CLASS**: acoperire la nivel de metodă sau clasă.
+- Utilitate: Aceste contori pot fi folosiți pentru a prioritiza testarea pe baza zonelor slab acoperite.
+> Link: https://www.jacoco.org/jacoco/trunk/doc/counters.html
+
+### Code Coverage vs. Mutational Testing
 
 Acest articol compară două metode diferite de măsurare a eficienței testelor: code coverage clasic și testarea mutațională. Autorii evidențiază că acoperirea completă nu înseamnă automat că testele sunt mai eficiente.
 
