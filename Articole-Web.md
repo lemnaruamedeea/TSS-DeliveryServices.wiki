@@ -32,7 +32,7 @@ Această secțiune oferă o sinteză a ideilor comune regăsite în articolele d
 
 Ghidul oficial al framework-ului JUnit 5 utilizat pentru testare unitară în Java oferă o prezentare detaliată a arhitecturii acestuia, explicând diferențele față de versiunile anterioare și introducând noi concepte precum Jupiter API, extensibilitate și suport pentru teste parametrizate.
 
-- Idei principale:
+  Idei principale:
 - Separarea în module: Platform, Jupiter, Vintage.
 - Adnotări moderne: @Test, @BeforeEach, @DisplayName, @Nested.
 - Suport avansat pentru testare modulară și parametrizată.
@@ -42,7 +42,7 @@ Ghidul oficial al framework-ului JUnit 5 utilizat pentru testare unitară în Ja
 
 Articolul introductiv despre testarea mutațională folosind biblioteca PIT prezintă conceptele teoretice de bază și pașii de integrare într-un proiect Java utilizând Maven.
 
-- Idei principale:
+  Idei principale:
 - Generarea automată de mutanți prin modificări minore în cod.
 - Evaluarea eficienței testelor existente.
 - Analiza rapoartelor de testare mutaționale.
@@ -52,7 +52,7 @@ Articolul introductiv despre testarea mutațională folosind biblioteca PIT prez
 
 Un ghid detaliat care acoperă cele mai importante funcționalități ale JUnit 5: de la scrierea testelor unitare până la utilizarea extensiilor și a testelor parametrizate. Totodată, oferă numeroase exemple de cod și bune practici pentru scrierea testelor clare.
 
-- Idei principale:
+  Idei principale:
 - Prezentarea principalelor adnotări disponibile în Jupiter.
 - Testare organizată prin utilizarea claselor interne.
 - Integrarea cu sistemele de build (ex: Maven, Gradle).
@@ -62,7 +62,7 @@ Un ghid detaliat care acoperă cele mai importante funcționalități ale JUnit 
 
 Site-ul oficial al instrumentului PIT pentru testare mutațională în Java este o resursă esențială pentru înțelegerea principiilor acestei metode și integrarea în dezvoltarea software.
 
-- Idei principale:
+  Idei principale:
 - Rulare automată și detectare a mutanților.
 - Suport pentru integrare CI/CD și analiza calității testelor.
 - Testare orientată pe acoperire reală, nu doar cantitativă.
@@ -72,7 +72,7 @@ Site-ul oficial al instrumentului PIT pentru testare mutațională în Java este
 
 Articolul amplu explică fundamentele testării mutaționale punând accent pe aplicabilitatea în proiecte Java. Sunt analizate atât beneficiile față de testarea tradițională, cât și comparația a celor mai utilizate unelte.
 
-- Idei principale:
+  Idei principale:
 - Diferențierea între mutanți echivalenți și neechivalenți.
 - Rolul testării mutaționale în acoperirea logicii decizionale.
 - Ghid de bune practici pentru testare riguroasă.
