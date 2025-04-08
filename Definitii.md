@@ -50,13 +50,13 @@
 <hr data-start="1379" data-end="1382" class="">
 <h2 data-start="1384" data-end="1407" class="">Tipuri de Testare</h2>
 <div class="overflow-x-auto bg-no-repeat contain-inline-size" bis_skin_checked="1">
-Tip | Descriere
--- | --
-Testare unitară | Testarea individuală a unei metode sau clase pentru a verifica funcționalitatea în izolare.
-Testare de integrare | Verificarea modului în care mai multe componente ale aplicației funcționează împreună.
-Testare funcțională | Asigură că aplicația respectă cerințele funcționale specificate.
-Testare regresivă | Verifică dacă modificările de cod nu afectează funcționalitățile existente.
-Testare automatizată | Teste scrise în cod care se pot rula automat, fără intervenție umană.
+
+
+Testare unitară = Testarea individuală a unei metode sau clase pentru a verifica funcționalitatea în izolare.
+Testare de integrare = Verificarea modului în care mai multe componente ale aplicației funcționează împreună.
+Testare funcțională = Asigură că aplicația respectă cerințele funcționale specificate.
+Testare regresivă = Verifică dacă modificările de cod nu afectează funcționalitățile existente.
+Testare automatizată = Teste scrise în cod care se pot rula automat, fără intervenție umană.
 
 </div>
 <hr data-start="2039" data-end="2042" class="">
