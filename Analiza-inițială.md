@@ -5,7 +5,6 @@ Acest wiki conține analiza detaliată a temei alese, inclusiv articole științ
 ## Capitole
 - [Analiza articolelor științifice](Analiza-articolelor-științifice.md)
 - [Pagini web relevante](Pagini-web-relevante.md)
-- [Definiții esențiale](Definiții-esențiale.md)
 - [Analiza aplicațiilor existente](Aplicații-de-livrare-similare.md)
 - [Setup și Configurare](Setup.md)
 
