@@ -86,7 +86,7 @@ JaCoCo (Java Code Coverage) este un instrument open-source utilizat pentru a mă
 - JaCoCo se integrează ușor în tool-uri CI/CD.
 - Rapoartele HTML facilitează vizualizarea zonelor netestate.
 - Este un prim pas esențial pentru optimizarea testelor.
-> Link: https://www.eclemma.org/jacoco/
+> Link: https://www.baeldung.com/jacoco
 
 ### Code Coverage vs. Testarea Mutațională
 
