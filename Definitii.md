@@ -50,9 +50,9 @@
 <hr data-start="1379" data-end="1382" class="">
 <div class="overflow-x-auto bg-no-repeat contain-inline-size" bis_skin_checked="1">
 
-# Testare în dezvoltare software
+#Tipuri de testare
 
-Acest document descrie diferitele tipuri de testare utilizate în dezvoltarea software pentru a asigura calitatea și funcționarea corectă a aplicațiilor.
+Mai jos sunt tipuri de testare utilizate în dezvoltarea software pentru a asigura calitatea și funcționarea corectă a aplicațiilor:
 
 
 ### 1. **Testare unitară**
