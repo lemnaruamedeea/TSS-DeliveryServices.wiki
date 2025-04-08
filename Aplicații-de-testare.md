@@ -1,16 +1,26 @@
-# Aplicații Similare pentru Testare Unitară în Java
+# 📊 Analiză Comparativă: Framework-uri și Tool-uri de Testare în Java
 
-| Aplicație / Tool       | Avantaje                                                                 | Dezavantaje                                                            |
-|------------------------|---------------------------------------------------------------------------|------------------------------------------------------------------------|
-| **JUnit 5**            | ✅ Standard în Java<br>✅ Ușor de învățat și integrat<br>✅ Suportă teste parametrizate și lifecycle hooks | ❌ Nu oferă rapoarte de acoperire cod<br>❌ Nu face mutation testing    |
-| **TestNG**             | ✅ Suportă paralelizare<br>✅ Configurare flexibilă a testelor (grupuri, priorități) | ❌ Comunitate mai mică<br>❌ Sintaxă ușor diferită față de JUnit       |
-| **PIT (Mutation Testing)** | ✅ Detectează lipsuri în teste<br>✅ Generează mutanți automat<br>✅ Rapoarte detaliate | ❌ Build mai lent<br>❌ Dificultăți în identificarea mutanților echivalenți |
-| **JaCoCo**             | ✅ Rapoarte grafice de acoperire cod<br>✅ Integrare ușoară cu Maven/Gradle | ❌ Nu oferă insight-uri despre calitatea testelor                     |
-| **Mockito**            | ✅ Ideal pentru mock-uri<br>✅ Integrare bună cu JUnit/TestNG             | ❌ Poate masca probleme reale dacă e folosit excesiv                  |
-| **Selenium (cu Java)** | ✅ Automatizare end-to-end<br>✅ Simulează acțiuni reale în browser       | ❌ Nu este pentru testare unitară<br>❌ Testele sunt lente și fragile  |
-| **AssertJ**            | ✅ Asserții fluente și clare<br>✅ Ușor de citit și înțeles               | ❌ Este doar o librărie de assertions, nu framework complet           |
-| **Spock (Groovy)**     | ✅ Sintaxă expresivă<br>✅ Suport pentru teste parametrizate și mocking    | ❌ Necesită cunoștințe de Groovy<br>❌ Nu este Java pur                |
+Această analiză evaluează un set de framework-uri și librării de testare, pe baza următorilor factori critici:
 
+- ⚙️ Funcționalitate oferită
+- 🧪 Tipul testelor suportate (unitar, integrare, UI, mutation)
+- 📈 Metrici & rapoarte generate
+- 🔧 Ușurință în integrare
+- 📚 Comunitate & documentație
+- 📌 Relevanță pentru aplicația de livrări
+
+---
+
+| Tool / Framework | Funcționalitate | Tipuri de Teste | Avantaje Cheie | Limitări Semnificative | Util în Proiectul de Livrări? |
+|------------------|------------------|------------------|----------------|-------------------------|------------------------------|
+| **JUnit 5** | Executare de teste unitare | ✅ Teste unitare<br>⚠️ Teste de integrare cu extensii | - Standard Java<br>- Integrare IDE<br>- Teste parametrizate<br>- Lifecycle control | - Nu oferă metrici de acoperire<br>- Fără mutation testing | ✅ Da. Teste de bază pentru `ServiciuLivrare` |
+| **TestNG** | Alternativă la JUnit cu mai mult control | ✅ Teste unitare<br>✅ Integrare<br>✅ Teste paralelizate | - Grupare & prioritizare<br>- Suport pentru suite XML | - Comunitate mai mică<br>- Nu este default în Java 11+ | ⚠️ Opțional. Alternativă la JUnit |
+| **PIT** | Mutation testing | ✅ Mutation testing | - Detectează lipsuri logice în teste<br>- Vizualizare mutanți supraviețuitori<br>- Integrare Maven/Gradle | - Timp de execuție mare<br>- Poate da falsuri cu mutanți echivalenți | ✅ Da. Folosit pentru evaluarea testelor scrise |
+| **JaCoCo** | Acoperire cod | ✅ Code coverage<br>⚠️ Linia, ramură, clasă | - Rapoarte HTML detaliate<br>- Integrare în CI pipelines | - Nu analizează calitatea testelor<br>- Nu evidențiază zone neacoperite logic | ✅ Da. Măsurare acoperire pentru testele noastre |
+| **Mockito** | Mocking & testare izolată | ✅ Unit testing cu dependențe | - Ușor de folosit<br>- Stabilește comportamentul dependențelor externe | - Poate ascunde lipsuri logice<br>- Necesită design clar pentru a fi eficient | ⚠️ Util dacă vom introduce clase dependente (ex: `NotificatorLivrare`) |
+| **Selenium** | Testare UI (automatizare) | ❌ Nu pentru teste unitare<br>✅ Teste E2E | - Testează flow real în browser<br>- Suportă multiple platforme | - Nu e relevant pentru testare logică<br>- Fragilitate mare la schimbări UI | ❌ Nu. Aplicația este back-end logic |
+| **AssertJ** | Asserții fluente | ✅ Unit testing | - Cod mai expresiv<br>- Ușor de citit pentru testare comportamentală | - Doar assertions, fără execuție sau mocking | ✅ Da. Crește claritatea în testele JUnit |
+| **Spock** (Groovy) | BDD + testare data-driven | ✅ Specificații<br>✅ Teste unitare/integration | - Sintaxă BDD<br>- Teste cu tabele de date<br>- Puternic pentru cazuri complexe | - Necesită Groovy<br>- Integrare Java parțială | ⚠️ Doar dacă echipa are experiență cu Groovy |
 
 ## Concluzie
 
