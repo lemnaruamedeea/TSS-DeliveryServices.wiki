@@ -1,0 +1,9 @@
+# 📈 Testare Unitară – Cuprins
+
+- [Definiții esențiale](Definitii)
+- [Articole științifice și pagini web relevante](Articole-Web)
+- [Identificarea serviciilor și resurselor disponibile](Servicii-si-resurse)
+
+---
+
+Această pagină oferă o privire de ansamblu asupra tehnicilor moderne de testare unitară în Java, aplicate pe un proiect de livrări. 
