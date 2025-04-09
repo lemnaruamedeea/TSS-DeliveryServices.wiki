@@ -11,15 +11,7 @@
 | **Maven / Gradle** | Sisteme de build și gestionare a dependențelor | [Maven](https://maven.apache.org/) / [Gradle](https://gradle.org/) |
 | **Checkstyle / PMD / SpotBugs** | Analizoare statice de cod pentru stil, erori și practici | [Checkstyle](https://checkstyle.sourceforge.io/) |
 
-## 2. API-uri și Servicii Externe (pentru extindere ulterioară)
-
-| Nume | Utilitate | Link |
-|------|----------|------|
-| **Google Maps API** | Calcul distanță reală între două adrese | [Google Maps Platform](https://developers.google.com/maps/documentation/distance-matrix) |
-| **OpenStreetMap / OSRM API** | Alternativă open-source la Google Maps | [OSRM Project](http://project-osrm.org/) |
-| **EasyPost / Shippo / Postmen** | API-uri comerciale pentru livrări reale | [EasyPost](https://www.easypost.com/) |
-
-## 3. Librării Java Utile
+## 2. Librării Java Utile
 
 | Nume | Descriere | Link |
 |------|-----------|------|
@@ -27,7 +19,7 @@
 | **SLF4J + Logback** | Logging profesional în aplicații Java | [SLF4J](http://www.slf4j.org/) |
 | **Gson / Jackson** | Parsare JSON (pentru comunicare API) | [Gson](https://github.com/google/gson) / [Jackson](https://github.com/FasterXML/jackson) |
 
-## 4. IDE-uri și Tool-uri Locale
+## 3. IDE-uri și Tool-uri Locale
 
 | Nume | Tip | Link |
 |------|-----|------|
@@ -35,7 +27,7 @@
 | **Eclipse / VS Code + Extensions** | IDE-uri alternative | [Eclipse](https://www.eclipse.org/) / [VS Code](https://code.visualstudio.com/) |
 | **Postman** | Testare API-uri (dacă adaugi REST în proiect) | [Postman](https://www.postman.com/) |
 
-## 5. Resurse de Învățare și Documentație
+## 4. Resurse de Învățare și Documentație
 
 | Resursă | Tip | Link |
 |---------|-----|------|
